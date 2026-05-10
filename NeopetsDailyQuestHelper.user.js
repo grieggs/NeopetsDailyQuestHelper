@@ -165,6 +165,20 @@
         );
         desc.appendChild(link);
         linksAdded++;
+      } else if (text.includes("ishing")) {
+        const link = createLink(
+          "https://www.neopets.com/water/fishing.phtml",
+          "Underwater Fishing",
+        );
+        desc.appendChild(link);
+        linksAdded++;
+      } else if (text.includes("opular")) {
+        const link = createLink(
+          "https://ncmall.neopets.com/mall/search.phtml?type=popular_items&cat=54&page=1&limit=24",
+          "NC Mall - popular items",
+        );
+        desc.appendChild(link);
+        linksAdded++;
       }
 
       if (linksAdded > 0) {
