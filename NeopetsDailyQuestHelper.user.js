@@ -1,5 +1,5 @@
 // ==UserScript==
-// @name         Neopets - Daily Quest Helper (Updated November 2025)
+// @name         Neopets - Daily Quest Helper
 // @namespace    neopets
 // @author       Original: blast me snowdaddy
 // @description  Adds a link to daily quests if available
@@ -7,7 +7,7 @@
 // @grant        none
 // @version 3.0
 // ==/UserScript==
-
+// based on: https://greasyfork.org/en/scripts/479268-neopets-daily-quest-helper-updated-november-2025
 (function () {
   "use strict";
 
@@ -163,7 +163,6 @@
           "NC Mall",
         );
         desc.appendChild(link);
-        desc.appendChild(link2);
         linksAdded++;
       }
 
