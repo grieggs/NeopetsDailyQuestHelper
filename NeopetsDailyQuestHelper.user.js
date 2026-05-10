@@ -5,7 +5,7 @@
 // @description  Adds a link to daily quests if available
 // @match         *://*.neopets.com/questlog/
 // @grant        none
-// @version 3.01
+// @version 3.02
 // ==/UserScript==
 
 // based on: https://greasyfork.org/en/scripts/479268-neopets-daily-quest-helper-updated-november-2025
